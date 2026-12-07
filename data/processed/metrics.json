@@ -1,0 +1,7 @@
+{
+  "train_dialogues": 14731,
+  "test_dialogues": 819,
+  "avg_turns_per_meeting": 11.2,
+  "rouge1_f1": 0.2442,
+  "rouge2_f1": 0.0545
+}
